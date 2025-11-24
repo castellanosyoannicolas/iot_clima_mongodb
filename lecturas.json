@@ -1,0 +1,42 @@
+[
+  {
+    "sensor_id": 8,
+    "ubicacion": "Cali",
+    "temperature": 22.33,
+    "humidity": 63.61,
+    "wind_speed": 3.42,
+    "timestamp": "2025-02-10T18:01:23.452319"
+  },
+  {
+    "sensor_id": 1,
+    "ubicacion": "Medellín",
+    "temperature": 12.82,
+    "humidity": 64.78,
+    "wind_speed": 5.86,
+    "timestamp": "2025-02-10T18:01:23.452343"
+  },
+  {
+    "sensor_id": 5,
+    "ubicacion": "Bogotá",
+    "temperature": 17.11,
+    "humidity": 31.66,
+    "wind_speed": 6.72,
+    "timestamp": "2025-02-10T18:01:23.452352"
+  },
+  {
+    "sensor_id": 5,
+    "ubicacion": "Barranquilla",
+    "temperature": 15.67,
+    "humidity": 68.8,
+    "wind_speed": 3.58,
+    "timestamp": "2025-02-10T18:01:23.452360"
+  },
+  {
+    "sensor_id": 4,
+    "ubicacion": "Bogotá",
+    "temperature": 11.81,
+    "humidity": 62.38,
+    "wind_speed": 3.32,
+    "timestamp": "2025-02-10T18:01:23.452368"
+  }
+]
